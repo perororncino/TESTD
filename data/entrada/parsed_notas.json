@@ -1,0 +1,34 @@
+{
+  "archivo_analizado": "certificado_estudios_prueba_2.pdf",
+  "promedio_general": 15.14,
+  "materias": [
+    {
+      "nombre": "Matemática",
+      "nota": 19
+    },
+    {
+      "nombre": "Comunicación",
+      "nota": 11
+    },
+    {
+      "nombre": "Ciencia y Tecnología",
+      "nota": 15
+    },
+    {
+      "nombre": "Historia y Ciencias Sociales",
+      "nota": 14
+    },
+    {
+      "nombre": "Inglés",
+      "nota": 16
+    },
+    {
+      "nombre": "Informática",
+      "nota": 17
+    },
+    {
+      "nombre": "Orientación Vocacional",
+      "nota": 14
+    }
+  ]
+}
